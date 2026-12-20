@@ -1,0 +1,124 @@
+{
+  "arch": "resnet18",
+  "dataset": "eurosat",
+  "device": "cuda",
+  "img_size": 128,
+  "best_val_acc": 0.982,
+  "test_acc": 0.981,
+  "test_macro_f1": 0.9804,
+  "train_minutes": 4.2,
+  "trainable_params_head": 5130,
+  "total_params": 11181642,
+  "per_class": {
+    "AnnualCrop": {
+      "precision": 0.993,
+      "recall": 0.9467,
+      "f1": 0.9693,
+      "support": 450
+    },
+    "Forest": {
+      "precision": 0.9889,
+      "recall": 0.9889,
+      "f1": 0.9889,
+      "support": 450
+    },
+    "HerbaceousVegetation": {
+      "precision": 0.9586,
+      "recall": 0.9778,
+      "f1": 0.9681,
+      "support": 450
+    },
+    "Highway": {
+      "precision": 0.9892,
+      "recall": 0.976,
+      "f1": 0.9826,
+      "support": 375
+    },
+    "Industrial": {
+      "precision": 0.9973,
+      "recall": 0.9893,
+      "f1": 0.9933,
+      "support": 375
+    },
+    "Pasture": {
+      "precision": 0.9574,
+      "recall": 0.9733,
+      "f1": 0.9653,
+      "support": 300
+    },
+    "PermanentCrop": {
+      "precision": 0.9554,
+      "recall": 0.9707,
+      "f1": 0.963,
+      "support": 375
+    },
+    "Residential": {
+      "precision": 0.9978,
+      "recall": 0.9933,
+      "f1": 0.9955,
+      "support": 450
+    },
+    "River": {
+      "precision": 0.9738,
+      "recall": 0.992,
+      "f1": 0.9828,
+      "support": 375
+    },
+    "SeaLake": {
+      "precision": 0.9912,
+      "recall": 1.0,
+      "f1": 0.9956,
+      "support": 450
+    }
+  },
+  "history": [
+    {
+      "stage": 1,
+      "epoch": 1,
+      "train_loss": 1.3462193788044037,
+      "train_acc": 0.6513227513227513,
+      "val_loss": 0.8487768966768995,
+      "val_acc": 0.8891358024691358
+    },
+    {
+      "stage": 1,
+      "epoch": 2,
+      "train_loss": 0.9653011749535011,
+      "train_acc": 0.8282539682539682,
+      "val_loss": 0.8339194770212527,
+      "val_acc": 0.8920987654320988
+    },
+    {
+      "stage": 2,
+      "epoch": 1,
+      "train_loss": 0.8151793943889557,
+      "train_acc": 0.8949206349206349,
+      "val_loss": 0.6544868582266349,
+      "val_acc": 0.9602469135802469
+    },
+    {
+      "stage": 2,
+      "epoch": 2,
+      "train_loss": 0.6773966038794744,
+      "train_acc": 0.9465079365079365,
+      "val_loss": 0.5938029183281792,
+      "val_acc": 0.9738271604938271
+    },
+    {
+      "stage": 2,
+      "epoch": 3,
+      "train_loss": 0.6261839443792111,
+      "train_acc": 0.9646031746031746,
+      "val_loss": 0.5697666497289399,
+      "val_acc": 0.9809876543209877
+    },
+    {
+      "stage": 2,
+      "epoch": 4,
+      "train_loss": 0.6047537144025167,
+      "train_acc": 0.9725925925925926,
+      "val_loss": 0.5700968126897459,
+      "val_acc": 0.9819753086419754
+    }
+  ]
+}

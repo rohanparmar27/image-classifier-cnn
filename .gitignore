@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datasets and experiments
+data/
+runs/
+backup/
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+/models/*.pt
+/assets/examples/
+/models/*.pt
+/assets/examples/
